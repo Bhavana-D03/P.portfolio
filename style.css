@@ -1,0 +1,112 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: black;
+  color: white;
+  overflow-x: hidden;
+}
+
+/* Neon cursor */
+.cursor {
+  width: 20px;
+  height: 20px;
+  border: 2px solid cyan;
+  border-radius: 50%;
+  position: fixed;
+  pointer-events: none;
+  box-shadow: 0 0 20px cyan;
+}
+
+/* Popup */
+.popup {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: #0ea5e9;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 0 20px #0ea5e9;
+  display: none;
+}
+
+/* Navbar */
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  background: rgba(0,0,0,0.7);
+}
+
+nav a {
+  color: cyan;
+  margin: 10px;
+  text-decoration: none;
+}
+
+nav a:hover {
+  text-shadow: 0 0 10px cyan;
+}
+
+/* Hero */
+.hero {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: radial-gradient(circle, #0ea5e9, #9333ea, black);
+}
+
+.hero h2 {
+  font-size: 40px;
+  text-shadow: 0 0 20px cyan;
+}
+
+.hero button {
+  padding: 10px 20px;
+  background: transparent;
+  border: 2px solid cyan;
+  color: cyan;
+  cursor: pointer;
+}
+
+.hero button:hover {
+  background: cyan;
+  color: black;
+}
+
+/* Skills */
+.skills span {
+  display: inline-block;
+  margin: 10px;
+  padding: 10px 15px;
+  border-radius: 20px;
+  background: rgba(255,255,255,0.1);
+  backdrop-filter: blur(10px);
+  transition: 0.3s;
+}
+
+.skills span:hover {
+  box-shadow: 0 0 15px cyan;
+}
+
+/* Cards */
+.card {
+  margin: 20px;
+  padding: 20px;
+  border-radius: 15px;
+  background: rgba(255,255,255,0.1);
+  backdrop-filter: blur(15px);
+  transition: 0.4s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px #9333ea;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+}
